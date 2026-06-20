@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Police Duty Dashboard</title>
+
+<link rel="icon"
+href="https://upload.wikimedia.org/wikipedia/commons/a/a0/Kerala_State_Police_Logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="header-top">
+
+            <div class="logo-section">
+
+                <img
+                class="police-logo"
+                src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Kerala_State_Police_Logo.png"
+                alt="Kerala Police">
+
+                <div>
+
+                    <div class="title-small">
+                        MUSEUM POLICE STATION OPERATIONS
+                    </div>
+
+                    <h1>
+                        Police Duty Dashboard
+                    </h1>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div
+        class="today-date"
+        id="todayDate">
+
+            Select a Date
+
+        </div>
+
+        <div class="date-picker-container">
+
+            <label class="date-label">
+                Select Duty Date
+            </label>
+
+            <div class="date-search-row">
+
+                <input
+                type="date"
+                id="datePicker">
+
+                <button
+                id="searchBtn"
+                class="search-date-btn">
+
+                    Search
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+<div class="container">
+
+    <section class="strength-card">
+
+        <div class="section-label">
+            STATION STRENGTH
+        </div>
+
+        <div class="section-title">
+            Force Availability
+        </div>
+
+        <div class="stats">
+
+            <div class="stat-box">
+
+                <div class="stat-number" id="sanctioned">
+                    0
+                </div>
+
+                <div class="stat-label">
+                    Sanctioned
+                </div>
+
+            </div>
+
+            <div class="stat-box">
+
+                <div class="stat-number" id="existing">
+                    0
+                </div>
+
+                <div class="stat-label">
+                    Existing
+                </div>
+
+            </div>
+
+            <div class="stat-box">
+
+                <div class="stat-number" id="vacancy">
+                    0
+                </div>
+
+                <div class="stat-label">
+                    Vacancy
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="search-section">
+
+        <input
+        type="text"
+        id="searchInput"
+        class="search-input"
+        placeholder="Search staff, duty, rank or section...">
+
+    </section>
+
+    <section class="duty-section">
+
+        <div class="section-label">
+            DAILY ALLOCATION
+        </div>
+
+        <div class="section-title">
+            Duty Allocation
+        </div>
+
+        <div
+        id="filterRow"
+        class="filter-row">
+        </div>
+
+        <div
+        id="duties"
+        class="duties-container">
+        </div>
+
+    </section>
+
+    <section class="staff-section">
+
+        <div class="section-label">
+            PERSONNEL
+        </div>
+
+        <div class="section-title">
+            Staff Directory
+        </div>
+
+        <div
+        id="staffDirectory"
+        class="staff-grid">
+        </div>
+
+    </section>
+
+</div>
+
+<footer class="bottom-nav">
+    From the Lab of Vay In Technologies Pvt Ltd
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
